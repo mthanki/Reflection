@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reflection</string>
+    <string name="qs_tile_label">Dashcam</string>
+    <string name="channel_recording_name">Dashcam Recording</string>
+    <string name="channel_recording_desc">Ongoing status and quick controls while recording</string>
+    <string name="channel_triggers_name">Auto-Start Prompts</string>
+    <string name="channel_triggers_desc">1-tap start alerts when Charging and Car Bluetooth connect</string>
+    <string name="channel_alerts_name">Safety &amp; Thermal Alerts</string>
+    <string name="channel_alerts_desc">Critical temperature, storage, and incident alerts</string>
+</resources>
